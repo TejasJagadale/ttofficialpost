@@ -238,7 +238,7 @@ const FormComponent = () => {
         }
       );
 
-      await axios.put(data.uploadUrl, file, {
+      await axios.post(data.uploadUrl, file, {
         headers: { "Content-Type": file.type }
       });
 
